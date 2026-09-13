@@ -14,7 +14,7 @@ I'm Parsa, an amatuer "Electrical Engineer" who is graduated with major in *Tele
 
 ## 🛠️ Tech Stack
 ### ⚙️ Primary Tools
-[![My Skills](https://skillicons.dev/icons?i=rust,c,bash,nix,linux&perline=13)](#)
+[![My Skills](https://skillicons.dev/icons?i=rust,c,bash,linux&perline=13)](#)
 
 ### 🪛 Secondary Tools
 ![Assembly](https://img.shields.io/badge/Assembly-654FF0?style=for-the-badge&logo=asm&logoColor=white)
