@@ -9,6 +9,7 @@ I'm Parsa, an amatuer "Electrical Engineer" who is graduated with major in *Tele
 
 - **🛜 Network Programming Enthusiast** - Exploring the inner workings of telecommunication systems
 - **📡 Digital & Wireless Communication Systems** - Exploring the the theorical and pratical aspects of communication systems.
+- **🔐 Cryptology** - Working on practical and theorical concepts of cryptology
 - **⚛️ Classical & Quantum Information Theory** - Diving into both classical and quantum algorithms and information theory
 - **⚡ Embedded Systems & Circuit Desing** - Building projects with microcontrollers and real-time systems
 
