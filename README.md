@@ -35,7 +35,6 @@ I'm Parsa, an amatuer "Electrical Engineer" who is graduated with major in *Tele
 ## ✏️ Editors
 ![Vim](https://img.shields.io/badge/VIM-%2311AB00.svg?style=for-the-badge&logo=vim&logoColor=white)
 ![Neovim](https://img.shields.io/badge/NeoVim-%2357A143.svg?&style=for-the-badge&logo=neovim&logoColor=white)
-![Zed](https://shields.io)(https://zed.dev)
 ![Visual Studio Code](https://img.shields.io/badge/VS%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
 ## 📎Curriculum vitae
